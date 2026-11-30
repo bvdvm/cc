@@ -1611,6 +1611,18 @@
      "title": "Jestem Rocky",
      "year": "2026"
     },
+    "8534s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-11-30",
+     "id": "8534s2r",
+     "length": 115,
+     "link": "https://www.cinema-city.pl/filmy/papierowy-tygrys/8534s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8534S2R.jpg",
+     "title": "Papierowy tygrys",
+     "year": "2026"
+    },
     "8540o2r": {
      "cinemas": [
       "Poznań - Kinepolis",
@@ -1798,6 +1810,19 @@
      "link": "https://www.cinema-city.pl/filmy/swiateczna-zabawa-z-peppa/8605d2r",
      "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8605D2R.jpg",
      "title": "Świąteczna zabawa z Peppą",
+     "year": "2026"
+    },
+    "8606o2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-11-30",
+     "id": "8606o2r",
+     "length": 126,
+     "link": "https://www.cinema-city.pl/filmy/violetta-villas/8606o2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8606O2R.jpg",
+     "title": "Violetta Villas",
      "year": "2026"
     },
     "8607o2r": {
@@ -2106,6 +2131,18 @@
      "title": "Victorian Psycho",
      "year": "2026"
     },
+    "8706s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-11-30",
+     "id": "8706s2r",
+     "length": 75,
+     "link": "https://www.cinema-city.pl/filmy/najlepsza-owsianka-na-swiecie/8706s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8706S2R.jpg",
+     "title": "Najlepsza owsianka na świecie",
+     "year": "2025"
+    },
     "8706s2r1": {
      "cinemas": [
       "Poznań - Plaza"
@@ -2143,6 +2180,19 @@
      "title": "Tajemnica śpiewających ptaków",
      "year": "2025"
     },
+    "8719s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-11-30",
+     "id": "8719s2r",
+     "length": 105,
+     "link": "https://www.cinema-city.pl/filmy/nakarmic-kruki/8719s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8719S2R.jpg",
+     "title": "Nakarmić kruki",
+     "year": "1976"
+    },
     "8727s2r": {
      "cinemas": [
       "Poznań - Kinepolis",
@@ -2172,6 +2222,71 @@
   },
   "2026-12": {
    "films": {
+    "7482d2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "7482d2r",
+     "length": 107,
+     "link": "https://www.cinema-city.pl/filmy/kot-prot/7482d2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/7482D2R.jpg",
+     "title": "Kot Prot",
+     "year": "2026"
+    },
+    "7803s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "7803s2r",
+     "length": 158,
+     "link": "https://www.cinema-city.pl/filmy/igrzyska-smierci-wschod-slonca-w-dniu-dozynek/7803s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/7803S2R.jpg",
+     "title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
+     "year": "2026"
+    },
+    "7826s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-12",
+     "id": "7826s2r",
+     "length": 103,
+     "link": "https://www.cinema-city.pl/filmy/kevin-sam-w-domu/7826s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/7826S2R.jpg",
+     "title": "Kevin sam w domu",
+     "year": "1990"
+    },
+    "8161s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8161s2r",
+     "length": 117,
+     "link": "https://www.cinema-city.pl/filmy/dziki-kon-dziewiec/8161s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8161S2R.jpg",
+     "title": "Dziki koń dziewięć",
+     "year": "2026"
+    },
+    "8181s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8181s2r",
+     "length": 105,
+     "link": "https://www.cinema-city.pl/filmy/poznaj-swojego-tescia/8181s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8181S2R.jpg",
+     "title": "Poznaj swojego teścia",
+     "year": "2026"
+    },
     "8181s2r1": {
      "cinemas": [
       "Poznań - Kinepolis",
@@ -2184,6 +2299,18 @@
      "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8181S2R1.jpg",
      "title": "Ladies Night - Poznaj swojego teścia",
      "year": "2026"
+    },
+    "8190s3r1": {
+     "cinemas": [
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-03",
+     "id": "8190s3r1",
+     "length": 102,
+     "link": "https://www.cinema-city.pl/filmy/500-mil-lektor/8190s3r1",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8190S3R1.jpg",
+     "title": "500 mil (lektor)",
+     "year": "2025"
     },
     "8270d2r": {
      "cinemas": [
@@ -2211,6 +2338,155 @@
      "title": "Hokus: Królestwo magii",
      "year": "2026"
     },
+    "8297d2r1": {
+     "cinemas": [
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8297d2r1",
+     "length": 109,
+     "link": "https://www.cinema-city.pl/filmy/hokus-krolestwo-magii-ukrainski-dubbing/8297d2r1",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8297D2R1.jpg",
+     "title": "Hokus: Królestwo magii ukraiński dubbing",
+     "year": "2026"
+    },
+    "8309s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8309s2r",
+     "length": 122,
+     "link": "https://www.cinema-city.pl/filmy/jak-obrabowac-bank/8309s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8309S2R.jpg",
+     "title": "Jak obrabować bank",
+     "year": "2026"
+    },
+    "8328s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8328s2r",
+     "length": 92,
+     "link": "https://www.cinema-city.pl/filmy/inna-mamusia/8328s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8328S2R.jpg",
+     "title": "Inna mamusia",
+     "year": "2026"
+    },
+    "8340s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8340s2r",
+     "length": 135,
+     "link": "https://www.cinema-city.pl/filmy/kroniki-lasu-wildwood/8340s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8340S2R.jpg",
+     "title": "Kroniki lasu. Wildwood",
+     "year": "2026"
+    },
+    "8344s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8344s2r",
+     "length": 115,
+     "link": "https://www.cinema-city.pl/filmy/ebenezer-scrooge-opowiesc-wigilijna/8344s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8344S2R.jpg",
+     "title": "Ebenezer Scrooge. Opowieść wigilijna",
+     "year": "2026"
+    },
+    "8344s2r2": {
+     "cinemas": [
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8344s2r2",
+     "length": 115,
+     "link": "https://www.cinema-city.pl/filmy/ebenezer-scrooge-opowiesc-wigilijna-ukrainski-dubbing/8344s2r2",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8344S2R2.jpg",
+     "title": "Ebenezer Scrooge. Opowieść wigilijna ukraiński dubbing",
+     "year": "2026"
+    },
+    "8352d2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8352d2r",
+     "length": 101,
+     "link": "https://www.cinema-city.pl/filmy/strus-pedziwiatr-i-zemsta-kojota/8352d2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8352D2R.jpg",
+     "title": "Struś Pędziwiatr i zemsta Kojota",
+     "year": "2026"
+    },
+    "8384o2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8384o2r",
+     "length": 165,
+     "link": "https://www.cinema-city.pl/filmy/lalka/8384o2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8384O2R.jpg",
+     "title": "Lalka",
+     "year": "2026"
+    },
+    "8393s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8393s2r",
+     "length": 115,
+     "link": "https://www.cinema-city.pl/filmy/narodzenie-krola-zero-ad/8393s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8393S2R.jpg",
+     "title": "Narodzenie Króla. Zero A.D.",
+     "year": "2025"
+    },
+    "8531s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8531s2r",
+     "length": 128,
+     "link": "https://www.cinema-city.pl/filmy/jestem-rocky/8531s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8531S2R.jpg",
+     "title": "Jestem Rocky",
+     "year": "2026"
+    },
+    "8534s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8534s2r",
+     "length": 115,
+     "link": "https://www.cinema-city.pl/filmy/papierowy-tygrys/8534s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8534S2R.jpg",
+     "title": "Papierowy tygrys",
+     "year": "2026"
+    },
+    "8540o2r": {
+     "cinemas": [
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8540o2r",
+     "length": 130,
+     "link": "https://www.cinema-city.pl/filmy/wiedzmin-25-rocznica/8540o2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8540O2R.jpg",
+     "title": "Wiedźmin 25 rocznica",
+     "year": "2001"
+    },
     "8562d2r": {
      "cinemas": [
       "Poznań - Kinepolis",
@@ -2224,6 +2500,96 @@
      "title": "Mój pies Barry",
      "year": "2026"
     },
+    "8566s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8566s2r",
+     "length": 196,
+     "link": "https://www.cinema-city.pl/filmy/ramajana-narodziny-legendy/8566s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8566S2R.jpg",
+     "title": "Ramajana. Narodziny legendy",
+     "year": "2026"
+    },
+    "8585s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8585s2r",
+     "length": 114,
+     "link": "https://www.cinema-city.pl/filmy/przemytnicy/8585s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8585S2R.jpg",
+     "title": "Przemytnicy",
+     "year": "2026"
+    },
+    "8595o2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8595o2r",
+     "length": 110,
+     "link": "https://www.cinema-city.pl/filmy/przepis-na-swieta/8595o2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8595O2R.jpg",
+     "title": "Przepis na święta",
+     "year": "2026"
+    },
+    "8606o2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8606o2r",
+     "length": 126,
+     "link": "https://www.cinema-city.pl/filmy/violetta-villas/8606o2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8606O2R.jpg",
+     "title": "Violetta Villas",
+     "year": "2026"
+    },
+    "8607o2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8607o2r",
+     "length": 125,
+     "link": "https://www.cinema-city.pl/filmy/nasza-rewolucja/8607o2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8607O2R.jpg",
+     "title": "Nasza rewolucja",
+     "year": "2026"
+    },
+    "8639s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-11",
+     "id": "8639s2r",
+     "length": 165,
+     "link": "https://www.cinema-city.pl/filmy/diuna-re-release/8639s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8639S2R.jpg",
+     "title": "Diuna (re-release)",
+     "year": "2021"
+    },
+    "8640s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-11",
+     "id": "8640s2r",
+     "length": 176,
+     "link": "https://www.cinema-city.pl/filmy/diuna-czesc-druga-re-release/8640s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8640S2R.jpg",
+     "title": "Diuna: Część druga (re-release)",
+     "year": "2023"
+    },
     "8658o2r": {
      "cinemas": [
       "Poznań - Kinepolis",
@@ -2236,6 +2602,45 @@
      "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8658O2R.jpg",
      "title": "André Rieu. Pada śnieg!",
      "year": "2026"
+    },
+    "8661s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8661s2r",
+     "length": 174,
+     "link": "https://www.cinema-city.pl/filmy/zobaczysz-wszystko/8661s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8661S2R.jpg",
+     "title": "Zobaczysz wszystko",
+     "year": "2026"
+    },
+    "8687d2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8687d2r",
+     "length": 55,
+     "link": "https://www.cinema-city.pl/filmy/niesamowite-przygody-skarpetek-4-do-roboty/8687d2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8687D2R.jpg",
+     "title": "Niesamowite przygody skarpetek 4: Do roboty!",
+     "year": "2026"
+    },
+    "8706s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8706s2r",
+     "length": 75,
+     "link": "https://www.cinema-city.pl/filmy/najlepsza-owsianka-na-swiecie/8706s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8706S2R.jpg",
+     "title": "Najlepsza owsianka na świecie",
+     "year": "2025"
     },
     "8711d2r": {
      "cinemas": [
@@ -2263,6 +2668,19 @@
      "title": "Buddy",
      "year": "2026"
     },
+    "8719s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8719s2r",
+     "length": 105,
+     "link": "https://www.cinema-city.pl/filmy/nakarmic-kruki/8719s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8719S2R.jpg",
+     "title": "Nakarmić kruki",
+     "year": "1976"
+    },
     "8720d2r": {
      "cinemas": [
       "Poznań - Kinepolis",
@@ -2276,6 +2694,44 @@
      "title": "Pikkuli i Świąteczny Renifer",
      "year": "2026"
     },
+    "8731d2r": {
+     "cinemas": [
+      "Poznań - Plaza",
+      "Poznań - Kinepolis"
+     ],
+     "firstSeen": "2026-12-01",
+     "id": "8731d2r",
+     "length": 81,
+     "link": "https://www.cinema-city.pl/filmy/elf-swiateczne-zyczenie/8731d2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8731D2R.jpg",
+     "title": "Elf. Świąteczne życzenie",
+     "year": null
+    },
+    "8732d2r": {
+     "cinemas": [
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-03",
+     "id": "8732d2r",
+     "length": 75,
+     "link": "https://www.cinema-city.pl/filmy/warsztat-swietego-mikolaja/8732d2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8732D2R.jpg",
+     "title": "Warsztat Świętego Mikołaja",
+     "year": "2026"
+    },
+    "8733s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-11",
+     "id": "8733s2r",
+     "length": 131,
+     "link": "https://www.cinema-city.pl/filmy/szklana-pulapka/8733s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8733S2R.jpg",
+     "title": "Szklana pułapka",
+     "year": null
+    },
     "8735s2r": {
      "cinemas": [
       "Poznań - Kinepolis",
@@ -2288,923 +2744,209 @@
      "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8735S2R.jpg",
      "title": "Spider-Man: Całkiem nowy dzień (wersja rozszerzona)",
      "year": "2026"
+    },
+    "8740s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-11",
+     "id": "8740s2r",
+     "length": 136,
+     "link": "https://www.cinema-city.pl/filmy/holiday-20-rocznica/8740s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8740S2R.jpg",
+     "title": "Holiday 20. rocznica",
+     "year": "2006"
+    },
+    "8751s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-12",
+     "id": "8751s2r",
+     "length": 120,
+     "link": "https://www.cinema-city.pl/filmy/kevin-sam-w-nowym-jorku/8751s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8751S2R.jpg",
+     "title": "Kevin sam w Nowym Jorku",
+     "year": "1992"
+    },
+    "8752s2r": {
+     "cinemas": [
+      "Poznań - Kinepolis",
+      "Poznań - Plaza"
+     ],
+     "firstSeen": "2026-12-11",
+     "id": "8752s2r",
+     "length": 238,
+     "link": "https://www.cinema-city.pl/filmy/minimaraton-kevin-sam-w-domu/8752s2r",
+     "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8752S2R.jpg",
+     "title": "Minimaraton: Kevin sam w domu",
+     "year": "2026"
     }
    }
   }
  },
  "showtimes": {
-  "7482d2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T16:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T12:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T14:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T17:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T16:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T12:00:00"
-   }
-  ],
   "7803s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T19:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T21:20:00"
+    "dt": "2026-11-30T20:30:00"
    },
    {
     "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T20:30:00"
+    "dt": "2026-11-30T20:30:00"
    },
    {
     "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T21:00:00"
+    "dt": "2026-11-30T21:00:00"
    },
    {
     "attrs": [
      "imax"
     ],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T21:50:00"
+    "dt": "2026-11-30T21:50:00"
    }
   ],
   "8161s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T20:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T17:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T20:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T10:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T18:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T17:20:00"
+    "dt": "2026-11-30T21:00:00"
    }
   ],
   "8181s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T19:00:00"
+    "dt": "2026-11-30T21:30:00"
    },
    {
     "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T19:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-26T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-27T16:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-27T19:00:00"
-   }
-  ],
-  "8222s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T16:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T16:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T16:00:00"
+    "dt": "2026-11-30T22:00:00"
    }
   ],
   "8297d2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T12:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T13:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T14:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T16:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T17:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T18:30:00"
-   }
-  ],
-  "8297d2r1": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-27T16:00:00"
+    "dt": "2026-11-30T21:00:00"
    },
    {
     "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-28T16:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-29T16:00:00"
+    "dt": "2026-11-30T20:30:00"
    }
   ],
   "8309s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T13:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T10:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T22:00:00"
-   }
-  ],
-  "8314s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T15:50:00"
+    "dt": "2026-11-30T22:00:00"
    }
   ],
   "8328s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T18:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T22:30:00"
+    "dt": "2026-11-30T21:40:00"
    },
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T18:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T18:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T18:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-26T22:30:00"
-   }
-  ],
-  "8331d2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T13:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T10:20:00"
-   }
-  ],
-  "8344s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T19:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T20:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T21:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T10:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T14:00:00"
-   }
-  ],
-  "8344s2r2": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T19:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T20:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-26T19:50:00"
-   }
-  ],
-  "8352d2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T12:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T13:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T15:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T18:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T12:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T15:00:00"
-   }
-  ],
-  "8352d2r1": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T12:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T13:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-26T13:00:00"
-   }
-  ],
-  "8366s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T18:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T18:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T18:30:00"
+    "dt": "2026-11-30T21:50:00"
    }
   ],
   "8384o2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T21:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T12:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T16:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T21:00:00"
-   }
-  ],
-  "8426s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T16:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T16:50:00"
-   }
-  ],
-  "8447o2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-26T14:00:00"
-   }
-  ],
-  "8456d2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T10:30:00"
-   }
-  ],
-  "8459s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T21:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T21:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T21:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T21:10:00"
+    "dt": "2026-11-30T21:00:00"
    }
   ],
   "8531s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T18:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T21:30:00"
+    "dt": "2026-11-30T20:20:00"
    },
    {
     "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T19:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T22:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T12:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T15:50:00"
+    "dt": "2026-11-30T19:50:00"
    }
   ],
-  "8540o2r": [
+  "8534s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-27T18:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-28T18:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-28T18:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-29T18:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-29T18:30:00"
+    "dt": "2026-11-30T20:40:00"
    }
   ],
   "8566s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T20:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T20:20:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T20:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T20:20:00"
-   }
-  ],
-  "8582d2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T10:30:00"
+    "dt": "2026-11-30T20:20:00"
    }
   ],
   "8585s2r": [
    {
     "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T19:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T22:00:00"
-   },
-   {
-    "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T19:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T22:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T15:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T16:50:00"
-   }
-  ],
-  "8588o2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T12:20:00"
+    "dt": "2026-11-30T22:30:00"
    }
   ],
   "8595o2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T20:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T20:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T17:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T18:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T20:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T20:30:00"
+    "dt": "2026-11-30T20:30:00"
    }
   ],
-  "8605d2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T11:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T13:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-26T11:00:00"
-   }
-  ],
-  "8607o2r": [
+  "8606o2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T19:20:00"
+    "dt": "2026-11-30T20:00:00"
    },
    {
     "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T18:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T21:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T15:15:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T16:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T19:20:00"
-   }
-  ],
-  "8633s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-28T15:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-28T15:00:00"
-   }
-  ],
-  "8659s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T18:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T18:00:00"
+    "dt": "2026-11-30T21:40:00"
    }
   ],
   "8661s2r": [
    {
     "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T20:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T21:40:00"
-   },
-   {
-    "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-23T20:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T18:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T20:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T21:40:00"
+    "dt": "2026-11-30T21:20:00"
    }
   ],
-  "8669o2r": [
+  "8706s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T18:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T18:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T18:00:00"
+    "dt": "2026-11-30T19:50:00"
    }
   ],
-  "8687d2r": [
+  "8719s2r": [
    {
     "attrs": [],
     "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T12:10:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T16:10:00"
+    "dt": "2026-11-30T20:50:00"
    },
    {
     "attrs": [],
     "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T10:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T11:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T10:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T11:15:00"
-   }
-  ],
-  "8705s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T14:40:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T15:50:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-26T15:20:00"
-   }
-  ],
-  "8715o2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-23T20:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T20:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T20:30:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T20:30:00"
-   }
-  ],
-  "8718d2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-24T16:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T10:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-25T16:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-25T10:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-26T16:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-26T10:00:00"
-   }
-  ],
-  "8727s2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Kinepolis",
-    "dt": "2026-11-27T20:00:00"
-   },
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-27T20:00:00"
-   }
-  ],
-  "8731d2r": [
-   {
-    "attrs": [],
-    "cinema": "Poznań - Plaza",
-    "dt": "2026-11-24T11:15:00"
+    "dt": "2026-11-30T21:00:00"
    }
   ]
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }
